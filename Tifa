@@ -1,0 +1,37 @@
+{
+	"name": "Tifa",
+	"description": "Tema escuro com preto quente e vermelho carmesim, inspirado na Tifa Lockhart.",
+	"authors": [
+		{ "name": "Voce", "id": "0" }
+	],
+	"semanticColors": {
+		"BACKGROUND_BASE_LOWEST": ["#0e0b0c"],
+		"BACKGROUND_BASE_LOWER": ["#141011"],
+		"BACKGROUND_BASE_LOW": ["#191314"],
+		"PANEL_BG": ["#141011"],
+		"CHANNEL_BACKGROUND_DEFAULT": ["#141011"],
+		"STANDALONE_CHANNEL_CONTENT_BACKGROUND": ["#141011"],
+		"MOBILE_ACTIONSHEET_BACKGROUND": ["#191314"],
+		"BACKGROUND_SURFACE_HIGH": ["#241a1c"],
+		"BACKGROUND_SURFACE_HIGHEST": ["#2c2023"],
+		"CARD_MUTED_BG": ["#241a1c"],
+		"TABLEROW_BACKGROUND_DEFAULT": ["#241a1c"],
+		"EMBED_BACKGROUND": ["#1e1516"],
+		"MOBILE_ALERT_BACKGROUND_DEFAULT": ["#1e1516"],
+		"MOBILE_ACTIONSHEET_GRADIENT_BACKGROUND_DEFAULT": ["#1e1516"],
+		"MOBILE_EXPRESSION_PICKER_BACKGROUND_DEFAULT": ["#191314"],
+		"MOBILE_CHATINPUT_BACKGROUND_DEFAULT": ["#241a1c"],
+		"MOBILE_CHATINPUT_BACKGROUND_ACTIVE": ["#2c2023"],
+		"INPUT_BACKGROUND_DEFAULT": ["#141011"],
+		"MOBILE_TEXT_HEADING_PRIMARY": ["#ffffff"],
+		"TEXT_STRONG": ["#fff1f0"],
+		"TEXT_DEFAULT": ["#eadbd8"],
+		"TEXT_SUBTLE": ["#bfa9a6"],
+		"TEXT_MUTED": ["#a08a88"],
+		"TEXT_LINK": ["#ff8a80"]
+	},
+	"rawColors": {
+		"BLURPLE_50": "#d6293a"
+	},
+	"spec": 2
+}
